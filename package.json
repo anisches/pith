@@ -1,0 +1,40 @@
+{
+  "name": "pith",
+  "version": "0.1.0",
+  "description": "Lean memory that survives Pi context compaction — the essential core after the bark is stripped.",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-coding-agent",
+    "compaction",
+    "memory",
+    "pith"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anisches/pith.git"
+  },
+  "homepage": "https://github.com/anisches/pith#readme",
+  "bugs": {
+    "url": "https://github.com/anisches/pith/issues"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "pi": {
+    "extensions": ["./extensions"],
+    "skills": ["./skills"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-agent-core": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "files": [
+    "extensions",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ]
+}
